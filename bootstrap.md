@@ -1,3 +1,5 @@
+The bootstrap function is used to manually bootstrap your application (instead of having `ng-app` on an element in your HTML).
+
 ### Example
 
 ```JavaScript
