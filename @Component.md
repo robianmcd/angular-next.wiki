@@ -59,7 +59,7 @@ Angular 1.x | Angular 2.0
 An object where a key is a property on your directive class and a value is a function that will be called when the corresponding property changes.
 
 ### controllerAs
-(optional. defaults to `ctrl`)
+(optional. defaults to `'ctrl'`)
 
 todo
 
