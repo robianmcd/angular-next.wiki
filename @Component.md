@@ -16,11 +16,11 @@ import {Component, TemplateConfig} from 'core/core.js';
 })
 class MyComp {
     constructor(myService: MyService) {
-
+        console.log('myParam: ' + this.myParam);
     }
 
     onParamChange(newValue) {
-        console.log('this.myParam is now: ' + newValue);
+        console.log('myParam is now: ' + newValue);
     }
 }
 ```
