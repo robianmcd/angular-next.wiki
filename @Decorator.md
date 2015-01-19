@@ -20,4 +20,19 @@ class MyDec {
 ### selector
 (required)
 
-See [[@Component|@Component#selector]]
+See [[@Component#selector|@Component#selector]]
+
+### bind 
+(optional)
+
+See [[@Component#bind|@Component#bind]]
+
+### observe
+(optional)
+
+See [[@Component#observe|@Component#observe]]
+
+### controllerAs
+(optional. defaults to `'ctrl'`)
+
+See [[@Component#controllerAs|@Component#controllerAs]]
