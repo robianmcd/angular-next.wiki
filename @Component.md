@@ -37,7 +37,7 @@ A string representing the css selector for your directive. It can take any of th
 
 Style | JavaScript | HTML
 --- | --- | ---
-Element | `<my-comp></my-comp>` | `selector: 'my-comp'`
+Element | `selector: 'my-comp'` | `<my-comp></my-comp>`
 Attribute | `selector: '[my-comp]'` | `<div my-comp></my-comp>`
 Class | `selector: '.my-comp'` | `<div class="my-comp"></div>`
 
