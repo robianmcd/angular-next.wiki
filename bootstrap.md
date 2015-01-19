@@ -1,5 +1,3 @@
-# bootstrap (component, options)
-
 ### Example
 
 ```JavaScript
@@ -11,8 +9,15 @@ angular.module('myApp', []);
 bootstrap(BaseComponent, {moduleName: 'myApp'});
 ```
 
-### component
-todo
+### parameters
+bootstrap(component, options)
 
-### options
-todo
+#### component
+The root component for you application
+
+#### options
+Configuration options for Angular Next. This will not be a parameter to `bootstrap()` in Angular 2.
+
+Field | Description | Required
+--- | --- | ---
+moduleName | The name of an existing Angular 1 module | :white_check_mark:
