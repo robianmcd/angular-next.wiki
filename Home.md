@@ -1,2 +1,4 @@
 * Annotations
-  * [[@Component|Component]]
+  * [[@Component|@Component]]
+  * [[@Decorator|@Decorator]]
+  * [[@NgInjectOne|@NgInjectOne]]
