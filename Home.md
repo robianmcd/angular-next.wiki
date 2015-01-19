@@ -1,10 +1,9 @@
-### Documentation Topics
+### Documentation
 
 * [[@Component|@Component]]
 * [[@Decorator|@Decorator]]
 * [[@InjectNgOne|@InjectNgOne]]
-*  [[bootstrap|bootstrap]]
-*  [[Home|Home]]
-*  [[NgElement|NgElement]]
-*  [[Service|Service]]
-*  [[TemplateConfig|TemplateConfig]]
+* [[TemplateConfig|TemplateConfig]]
+* [[bootstrap|bootstrap]]
+* [[NgElement|NgElement]]
+* [[Service|Service]]
