@@ -72,4 +72,4 @@ An array of services that your component or it's child components use. In angula
 
 Angular 1.x | Angular 2.0
 --- | ---
-`componentServices: [MyService]` | `app.service('myService', MyService)`
+`app.service('myService', MyService)` | `componentServices: [MyService]`
