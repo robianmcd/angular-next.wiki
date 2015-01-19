@@ -2,8 +2,10 @@ In Angular 2 you will inject services with type annotations. However since Angul
 
 ### Example
 
+```JavaScript
 class MyService {
     constructor(@InjectNgOne('$location') $location) {
         $location.path('https://github.com/robianmcd/angular-next');
     }
 }
+```
