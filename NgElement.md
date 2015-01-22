@@ -3,7 +3,7 @@ NgElement can be injected into a [[@Component|@Component]] or [[@Decorator|@Deco
 ### Example
 
 ```Javascript
-import {Component, NgElement} from 'core/core.js';
+import {Component, TemplateConfig, NgElement} from 'core/core.js';
 
 @Component({
     selector: 'my-comp',
