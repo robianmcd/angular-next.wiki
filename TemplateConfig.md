@@ -1,4 +1,4 @@
-Template store information about the template for a [[@Component|@Component]].
+TemplateConfig is used to store information about the template for a [[@Component|@Component]].
 
 ### Example
 
