@@ -1,4 +1,4 @@
-With angular-next (and Angular 2.0) any class can be used as a service. In order to register it with Angular you just need to list it in your root component's [[Component Services|@Component#componentservices]]
+With angular-next (and Angular 2.0) any class can be used as a service. In order to register it with Angular you just need to list it in your root component's [[componentServices|@Component#componentservices]].
 
 ### Example
 ```JavaScript
