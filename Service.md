@@ -9,7 +9,6 @@ class MyService1 {
 }
 
 class MyService2 {
-    //Angular will inject MyService1 into the constructor
     constructor(myService1: MyService1) {
         
     }
@@ -24,7 +23,7 @@ class MyService2 {
 
 })
 class MyComp {
-    constructor() {
+    constructor(myservice2: MyService2) {
         ...
     }
 }
